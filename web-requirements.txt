@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+-r runtime.txt
+torch==2.6.0+cpu
+numpy==1.26.4
+scikit-learn==1.5.2
+sentence-transformers==3.4.1
+transformers==4.49.0
+flask>=3.1,<4
+waitress

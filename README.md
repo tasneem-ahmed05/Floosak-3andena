@@ -1,5 +1,7 @@
 # Floosak 3andena | AI Banking Assistant
 
+**New web edition** · [Windows and VS Code setup](START-HERE.md) · Install from `runtime.txt` and run `python server.py`. The Streamlit instructions below cover the original interface.
+
 **An intelligent banking customer support system powered by Natural Language Processing (NLP) and Machine Learning.**
 
 ## Project Overview

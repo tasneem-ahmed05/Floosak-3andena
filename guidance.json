@@ -1,0 +1,310 @@
+{
+  "card_arrival": [
+    "Check the delivery status and address in the app.",
+    "If overdue, ask the issuer to trace it. Freeze it if marked delivered but missing."
+  ],
+  "card_delivery_estimate": [
+    "Find the dispatch date and shipping method.",
+    "Check the issuer’s delivery window for your region before requesting a replacement."
+  ],
+  "card_not_working": [
+    "Check activation, expiry and any card controls.",
+    "If there’s no security alert, ask the issuer which transaction type was blocked."
+  ],
+  "card_linking": [
+    "Open the official app’s linked cards section.",
+    "Check ownership and eligibility requirements before following the secure linking prompts."
+  ],
+  "activate_my_card": [
+    "Find your new card in the issuer’s official app.",
+    "Follow its activation instructions or use the contact method on the card carrier."
+  ],
+  "card_about_to_expire": [
+    "Check your renewal notice and mailing address.",
+    "Ask when the replacement will arrive and how to update recurring payments."
+  ],
+  "get_physical_card": [
+    "Check whether your plan includes a physical card.",
+    "Review delivery options and fees in the official cards section."
+  ],
+  "order_physical_card": [
+    "Look for an existing order before placing another.",
+    "Confirm the delivery address, price and shipping method in the issuer’s app."
+  ],
+  "getting_spare_card": [
+    "Check the additional card allowance for your plan.",
+    "Compare issue and delivery fees before requesting a spare."
+  ],
+  "getting_virtual_card": [
+    "Look for virtual cards in the official app.",
+    "Review online spending controls and eligibility before creating one."
+  ],
+  "get_disposable_virtual_card": [
+    "Check whether single-use cards are offered.",
+    "Read the restrictions on recurring charges and deposits before use."
+  ],
+  "virtual_card_not_working": [
+    "Check online payment controls and the virtual card’s status.",
+    "Confirm the merchant accepts virtual cards and check for an authentication request."
+  ],
+  "disposable_card_limits": [
+    "Review the single-use card terms and spending limits.",
+    "Check restrictions on repeated purchases and subscription merchants."
+  ],
+  "card_acceptance": [
+    "Identify the payment network logo on your card.",
+    "Check merchant acceptance and any country or online restrictions."
+  ],
+  "visa_or_mastercard": [
+    "Check the network shown in the app or on the card.",
+    "Ask the issuer whether you can choose a network when ordering."
+  ],
+  "supported_cards_and_currencies": [
+    "Check the issuing country and card network.",
+    "Compare these and your currency with the provider’s accepted funding methods."
+  ],
+  "change_pin": [
+    "Use the issuer’s official PIN management instructions.",
+    "If an ATM is required, use one recommended by the issuer and shield the keypad."
+  ],
+  "pin_blocked": [
+    "Stop further PIN attempts.",
+    "Use the official unblock process or contact your issuer through a verified channel."
+  ],
+  "pending_transfer": [
+    "Check the transfer status and expected completion date.",
+    "Avoid sending again while pending. Ask for a trace if overdue."
+  ],
+  "failed_transfer": [
+    "Review the failure message and whether funds were debited.",
+    "Confirm the original transfer has settled or returned before retrying."
+  ],
+  "declined_transfer": [
+    "Check the decline notice, limits and available funds.",
+    "Confirm beneficiary eligibility with your bank before attempting again."
+  ],
+  "transfer_not_received_by_recipient": [
+    "Verify the recipient details privately and check completion status.",
+    "Ask the sending bank to trace the transfer using its reference."
+  ],
+  "cancel_transfer": [
+    "Check immediately for a cancellation option in the official app.",
+    "Contact the sending bank promptly to ask about a recall. Recovery is not guaranteed."
+  ],
+  "transfer_timing": [
+    "Check the transfer method, submission time and destination.",
+    "Compare the quoted arrival window with cutoffs and bank holidays."
+  ],
+  "transfer_fee_charged": [
+    "Compare the transfer receipt with the quoted fee.",
+    "Ask whether an intermediary or recipient bank applied a separate charge."
+  ],
+  "beneficiary_not_allowed": [
+    "Check the destination, currency and recipient type.",
+    "Ask the bank to explain restrictions without trying to bypass them."
+  ],
+  "receiving_money": [
+    "Confirm which incoming payment methods your account accepts.",
+    "Use the bank’s secure receive feature with a trusted sender."
+  ],
+  "transfer_into_account": [
+    "Find incoming transfer instructions for the chosen currency.",
+    "Verify the payment network and reference requirements with the receiving bank."
+  ],
+  "balance_not_updated_after_bank_transfer": [
+    "Check whether the sender’s transfer completed.",
+    "If overdue, ask the receiving bank to investigate using the payment confirmation."
+  ],
+  "pending_cash_withdrawal": [
+    "Review the withdrawal status in your banking app.",
+    "Note the ATM location, time and whether any cash came out. Avoid a duplicate withdrawal."
+  ],
+  "card_swallowed": [
+    "Freeze the retained card through the official app if possible.",
+    "Contact your issuer immediately from a safe location. Decline help from strangers."
+  ],
+  "declined_cash_withdrawal": [
+    "Check your cash limit, available funds and ATM compatibility.",
+    "If debited without cash, record the location and report the discrepancy promptly."
+  ],
+  "wrong_amount_of_cash_received": [
+    "Count the cash somewhere safe and retain the receipt.",
+    "Report the amount requested and amount dispensed to the issuer promptly."
+  ],
+  "atm_support": [
+    "Check your bank’s ATM locator and supported card networks.",
+    "Review withdrawal limits and any operator fee before continuing."
+  ],
+  "cash_withdrawal_charge": [
+    "Compare the ATM receipt with your account’s cash withdrawal tariff.",
+    "Ask which charges came from the ATM operator and which came from the issuer."
+  ],
+  "wrong_exchange_rate_for_cash_withdrawal": [
+    "Check the receipt for the currency selected at the ATM.",
+    "Compare the posted conversion with the issuer’s rate and any operator conversion."
+  ],
+  "top_up_by_cash_or_cheque": [
+    "Check whether cash or cheque funding is supported.",
+    "Use only the deposit channels listed by your provider."
+  ],
+  "balance_not_updated_after_cheque_or_cash_deposit": [
+    "Keep the deposit receipt and check the clearing period.",
+    "Ask the accepting branch or provider to trace the deposit if overdue."
+  ],
+  "declined_card_payment": [
+    "Read the decline reason and check spending controls.",
+    "Check whether a hold exists before making another payment."
+  ],
+  "pending_card_payment": [
+    "Check whether the entry is an authorization hold.",
+    "Confirm order status with the merchant before paying again."
+  ],
+  "transaction_charged_twice": [
+    "Compare both entries and check if either is pending.",
+    "For two recognized posted charges, ask the merchant to correct the duplicate."
+  ],
+  "reverted_card_payment?": [
+    "Check for a released hold or returned amount.",
+    "Confirm with the merchant whether your order still needs payment."
+  ],
+  "card_payment_fee_charged": [
+    "Compare the posted fee with your plan’s payment terms.",
+    "Check merchant surcharges and currency conversion separately."
+  ],
+  "card_payment_wrong_exchange_rate": [
+    "Check the purchase currency and posted date.",
+    "Compare the receipt with the applied rate and any merchant conversion."
+  ],
+  "extra_charge_on_statement": [
+    "Compare the statement description with receipts and subscriptions.",
+    "Report any unfamiliar charge to your bank immediately through a verified channel."
+  ],
+  "contactless_not_working": [
+    "Check that contactless is enabled and the card is active.",
+    "If safe, try chip payment and ask the issuer about contactless limits."
+  ],
+  "request_refund": [
+    "For a recognized purchase, review the merchant’s return policy.",
+    "Request written confirmation of the refund. Report unauthorized payments directly to the bank."
+  ],
+  "Refund_not_showing_up": [
+    "Check the original payment method for a credit or reversal.",
+    "Ask the merchant for the refund date and tracking reference if overdue."
+  ],
+  "apple_pay_or_google_pay": [
+    "Check card and device eligibility for your wallet.",
+    "Start setup from the official wallet or bank app and follow secure verification prompts."
+  ],
+  "lost_or_stolen_card": [
+    "Freeze the card if possible and report the loss to the issuer immediately.",
+    "Review recent activity and request replacement instructions."
+  ],
+  "compromised_card": [
+    "Lock the card and contact the issuer’s fraud team immediately.",
+    "Report suspicious transactions and ask about card replacement."
+  ],
+  "card_payment_not_recognised": [
+    "Freeze the affected card and alert your issuer immediately.",
+    "Note the merchant and date for a dispute through the official banking channel."
+  ],
+  "cash_withdrawal_not_recognised": [
+    "Contact the issuer’s fraud line immediately and lock the card if possible.",
+    "Report the ATM entry and review other withdrawals."
+  ],
+  "direct_debit_payment_not_recognised": [
+    "Alert your bank immediately about the unfamiliar debit.",
+    "Ask about disputing the debit and stopping future collections under that mandate."
+  ],
+  "lost_or_stolen_phone": [
+    "Contact your bank immediately to secure mobile access.",
+    "Ask your carrier to suspend the SIM and use official remote device locking."
+  ],
+  "passcode_forgotten": [
+    "Open account recovery from the genuine banking app.",
+    "If locked out, contact verified support. Never share a reset code."
+  ],
+  "verify_my_identity": [
+    "Start identity verification inside the official app.",
+    "Check accepted documents and submit them only through the bank’s secure process."
+  ],
+  "unable_to_verify_identity": [
+    "Review the rejection notice for document or photo issues.",
+    "Check expiry, lighting and name consistency before resubmitting securely."
+  ],
+  "why_verify_identity": [
+    "Check the request inside the official app to rule out phishing.",
+    "Read the provider’s verification purpose and privacy notice before submitting documents."
+  ],
+  "verify_source_of_funds": [
+    "Verify the request independently with the bank.",
+    "Check which records are accepted and upload only through the secure portal."
+  ],
+  "edit_personal_details": [
+    "Open personal settings in the official app.",
+    "Check which changes require supporting documents or branch verification."
+  ],
+  "automatic_top_up": [
+    "Review automatic funding rules in the app.",
+    "Check the trigger balance, funding source and limits before enabling or changing a rule."
+  ],
+  "pending_top_up": [
+    "Check the top-up status and funding account for a hold.",
+    "Avoid repeating the top-up until the provider confirms its status."
+  ],
+  "top_up_failed": [
+    "Review the failure reason, funding method and limits.",
+    "Check for a debit or hold before trying again."
+  ],
+  "top_up_reverted": [
+    "Compare the reversal with the original funding entry.",
+    "Ask the funding provider to trace the return if it is overdue."
+  ],
+  "verify_top_up": [
+    "Confirm the top-up was yours before approving anything.",
+    "Complete verification only inside the official app. Report unexpected requests."
+  ],
+  "top_up_limits": [
+    "Check the remaining daily and monthly funding allowance.",
+    "Review any method-specific limits and the reset date."
+  ],
+  "topping_up_by_card": [
+    "Check eligible funding cards and supported currencies.",
+    "Review the fee preview in the official add-money flow before confirming."
+  ],
+  "top_up_by_card_charge": [
+    "Compare the top-up receipt with the fee preview.",
+    "Ask the funding card issuer about separate cash-equivalent charges."
+  ],
+  "top_up_by_bank_transfer_charge": [
+    "Check the sending bank’s transfer fee and funding receipt.",
+    "Ask whether correspondent bank charges affected the amount credited."
+  ],
+  "exchange_rate": [
+    "Check the currency pair and direction of conversion.",
+    "Review the current quote and how long it remains valid."
+  ],
+  "exchange_via_app": [
+    "Open the official exchange feature and select both currencies.",
+    "Review the final amount, rate and fees before deciding."
+  ],
+  "exchange_charge": [
+    "Compare the exchange receipt with your plan’s fee schedule.",
+    "Check for allowance limits and timing surcharges."
+  ],
+  "fiat_currency_support": [
+    "Check the provider’s current currency list.",
+    "Verify separately whether holding, sending and receiving are available."
+  ],
+  "country_support": [
+    "Check eligibility for your country of residence.",
+    "Confirm whether the specific service is available in your region."
+  ],
+  "age_limit": [
+    "Check the provider’s minimum age for your region.",
+    "Ask about eligibility for supervised accounts if relevant."
+  ],
+  "terminate_account": [
+    "Review outstanding payments, subscriptions and remaining funds.",
+    "Download needed statements and follow the bank’s formal closure process."
+  ]
+}

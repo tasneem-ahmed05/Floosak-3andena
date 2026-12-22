@@ -1,0 +1,66 @@
+{% set nav=[('/','Home'),('/services','Services'),('/help','Help Center'),('/about','About')] %}
+{% set current='/help' if route in ['solution','clarify','help'] else '/services' if cat or route=='services' else request.path %}
+{% macro logo() %}<a class="logo" href="/">floosak<span>.</span><small>3andena</small></a>{% endmacro %}
+{% macro grid() %}
+<div class="grid">{% for k,c in cats.items() %}<a class="tile" href="/services/{{k}}"><img alt="" src="/static/{{k}}.webp">{{c[0]}}{% if route=='services' %}<b>›</b>{% endif %}</a>{% endfor %}</div>
+{% endmacro %}
+{% macro banner(title,desc,pic,crumb=false) %}
+<section class="banner mint"><div>{% if crumb %}<small><a href="/">Home</a> / <a href="/services">Services</a> / {{cats[cat][0]}}</small>{% endif %}
+<h1>{{title}}</h1><p>{{desc}}</p></div><img alt="" src="/static/{{pic}}.webp"></section>
+{% endmacro %}
+{% macro inquiry(retry=false) %}
+<form class="dark ask" id="ask">
+{% if retry %}<h2>Describe what happened.</h2>{% else %}<h1>Tell us what happened.</h1><p>Describe your banking issue in your own words (English or Arabic).</p>{% endif %}
+<textarea name="text" aria-label="Banking problem" dir="auto" maxlength="1000" required placeholder="{{'Add context about the issue…' if retry else 'Describe your banking problem…'}}"></textarea>
+<div class="row"><button>{{'Try again' if retry else 'Find my solution'}}</button><small>Never share your PIN, passwords, OTPs or full card or account numbers.</small></div><output role="alert"></output>
+</form>
+{% endmacro %}
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{'Your solution' if issue else cats[cat][1] if cat else {'home':'Home','help':'Smart Help Center','clarify':'Let’s clarify','services':'Banking services','about':'About us'}[route]}} · Floosak 3andena</title>
+<link rel="stylesheet" href="/static/site.css"><script defer src="/static/site.js"></script></head>
+<body class="{{route.split('/')[0]}}"><header>{{logo()}}<nav>{% for path,title in nav %}<a href="{{path}}" {% if path==current %}aria-current="page"{% endif %}>{{title}}</a>{% endfor %}</nav></header>
+<main>
+{% if route=='home' %}
+<section class="hero"><div><h1>Banking<br>problems.<br>Smarter<br>solutions.</h1>
+<p>Tell us what happened. Find the right support for your banking issue.</p><a class="btn" href="/help">Find my solution</a></div>
+<div class="portrait"><div class="dark note">Having a banking problem?<span>We’re here to guide you.</span></div></div></section>
+<section class="mint chooser"><div><h2>Find help with your banking needs.</h2><p>Choose the service that matches your issue.</p></div>{{grid()}}</section>
+{% elif route=='help' %}
+{{inquiry()}}<h2>Real problems. Real guidance.</h2>
+<div class="grid photos">{% for k,title in [('atm','ATM issues'),('cards','Card problems'),('transfers','Transfer delays')] %}<a href="/services/{{k}}"><img alt="" src="/static/photo-{{k}}.webp">{{title}}<b>›</b></a>{% endfor %}</div>
+<section class="mint protect"><div><h2>Your money deserves<br>protection.</h2><p>Guidance for lost cards and suspicious activity.</p><a class="btn" href="/services/security">Get security help</a></div><img src="/static/security.webp" alt=""></section>
+{% elif route=='clarify' %}
+{{banner('Let’s clarify your issue.','We couldn’t confidently identify your banking issue. Add a little detail or choose a category.','digital')}}
+{{inquiry(true)}}<h2>Or choose a category</h2>{{grid()}}
+{% elif route=='solution' %}
+<section class="result"><div><small><a href="/">Home</a> / <a href="/help">Help Center</a> / Your solution</small><h1>Your next steps.</h1>
+<strong>{{cats[cat][0]}}</strong><p>{{'Model prediction' if predicted else 'Your selection'}} · {{issue.label}}</p></div><img src="/static/{{cat}}.webp" alt=""></section>
+<section class="mint steps"><h2>Recommended next steps</h2><ol>
+{% for s in steps %}<li>{{s}}</li>{% endfor %}
+<li>For account-specific help, contact {{team}} through your bank’s official app or verified website.</li></ol></section>
+<section class="dark bar"><div>Recommended support department<h2>{{team}}</h2></div><a class="btn" href="/help">Describe another issue</a></section>
+<p class="fine">General guidance only. No banking action has been performed. <a href="/help">Wrong match? Try again.</a></p>
+{% else %}
+{% if route=='about' %}
+{{banner('Banking support, made simpler.','Floosak 3andena helps you find relevant guidance and the appropriate support team.','security')}}
+<div class="two"><article><h2>Why we exist.</h2><p>Banking issues can be confusing. We help customers find useful next steps without searching through unrelated information.</p></article>
+<article><h2>What we do.</h2><p>Our intent-classification system processes English banking inquiries and uses a local phrase translator for common Arabic questions. We don’t access accounts or perform transactions.</p></article></div>
+{% elif cat %}
+{{banner(cats[cat][1],cats[cat][2],cat,true)}}<h2>Choose your issue.</h2>
+<div class="two list">{% for key,r in issues.items() if r.uiCategory==cat %}<a href="{{'/solution?issue='+ (key|urlencode)}}"><i>•</i>{{r.label}}<b>›</b></a>{% endfor %}</div>
+{% else %}
+{{banner('Banking services.','Browse common banking issues and find the right support for your needs.','cards')}}<h2>Choose a service.</h2>{{grid()}}
+{% endif %}
+<section class="dark bar"><div><h2>Can’t find your issue?</h2>Describe what happened in your own words.</div><a class="btn" href="/help">Find my solution</a></section>
+{% endif %}
+</main>
+<footer><div>{{logo()}}<small>Independent banking support guidance. Not a bank. No account access or transactions.</small><nav>{% for path,title in nav %}<a href="{{path}}">{{title}}</a>{% endfor %}</nav></div></footer>
+<button id="launch" aria-controls="chat" aria-expanded="false" aria-label="Chat with Floos"><img alt="" src="/static/floos.webp"></button>
+<aside id="chat" hidden aria-label="Floos chat">
+<div class="dark row"><img alt="" src="/static/floos.webp"><strong>Floos</strong><button id="reset">Reset</button><button aria-label="Close chat" id="closeChat">×</button></div>
+<div id="messages" role="log" aria-live="polite"></div>
+<div class="quick"><a href="/services">Services</a><a href="/help">Help Center</a><a href="/services/security">Security</a></div>
+<small>Never share passwords, codes or account details.<br>لا تشارك بياناتك البنكية أو أي رمز سري</small>
+<form id="conversation"><input dir="auto" aria-label="Message Floos" name="text" maxlength="1000" autocomplete="off" required placeholder="Ask Floos · اكتب سؤالك"><button aria-label="Send">↑</button></form>
+</aside></body></html>
